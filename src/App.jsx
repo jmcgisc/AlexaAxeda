@@ -23,12 +23,10 @@ import LanguageDetector     from "./components/Aux/LanguageDetector";
 import ChatbotGPT           from "./components/Aux/ChatbotGPT";
 import { HomeEs }           from "./components/Home/HomeEs";
 import { HomeEn }           from "./components/Home/HomeEn"; 
-import { FloatingWhatsApp } from 'react-floating-whatsapp'; 
 import Error404             from "./Error404";
 import BlogHome             from "./components/Blog/BlogHome";
 import Post                 from "./components/Blog/Post";
 import ChatBubble           from "./components/ChatBubble";
-import CustomWhatsApp       from "./components/CustomWhatsApp";
 import AsesoresPage         from "./pages/asesores";
 import Reventas             from "./pages/Reventas";
 import SeoJsonLd  from "./components/SeoJsonLd";
@@ -125,7 +123,6 @@ function App() {
                 <>
                   <ChatBubble />
                   {/* <ChatbotGPT /> */}
-                  <CustomWhatsApp />
                 </>
               )}   
             </BrowserRouter>  
