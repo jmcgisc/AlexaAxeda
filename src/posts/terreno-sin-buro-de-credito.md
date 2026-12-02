@@ -25,6 +25,3 @@ Un desarrollo serio te dará constancia de situación fiscal, acta constitutiva 
 ---
 
 Sí, es posible comprar sin buró de forma segura si haces la debida diligencia.
-
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

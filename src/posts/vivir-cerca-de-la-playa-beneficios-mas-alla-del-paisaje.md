@@ -20,5 +20,3 @@ Las propiedades cerca de la costa tienen mayor demanda en alquiler vacacional y 
 
 La escasez de terrenos frente al mar asegura que su valor aumente con el tiempo.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

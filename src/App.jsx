@@ -21,8 +21,6 @@ import CookieDashboard      from "../src/components/Aux/CookieDashboard";
 import ChatLogsDashboard    from "../src/components/Aux/ChatLogsDashboard";
 import CookieConsent        from "./components/Aux/CookieConsent";
 import LanguageDetector     from "./components/Aux/LanguageDetector";
-import Bio                  from "./components/Aux/Bio";
-import BioEn                from "./components/Aux/BioEn";
 import ChatbotGPT           from "./components/Aux/ChatbotGPT";
 import { HomeEs }           from "./components/Home/HomeEs";
 import { HomeEn }           from "./components/Home/HomeEn"; 
@@ -59,12 +57,12 @@ function App() {
 
         <Helmet>
 
-        <title>Isla Diamante | Alexa Delgado</title>
+        <title>Isla Diamante</title>
         <meta name="description" content="Axeda terrenos residenciales en Mérida y Cancún, inversiones inmobiliarias, sin comprobar buró de crédito." />
         <meta name="keywords" content="Isla Diamante Cancún, Terrenos en Cancún, Inversiones" />
 
         {/* Open Graph / Facebook */}
-        <meta property="og:title" content="Isla Diamante | Alexa Delgado" />
+        <meta property="og:title" content="Isla Diamante" />
         <meta property="og:description" content="Un proyecto único, planeado de manera integral, cuidando siempre el entorno ecológico de la zona. Ofrecemos una gran variedad de servicios y amenidades que te ofrecen la mejor calidad de vida y seguridad que mereces" />
         <meta property="og:image" content="https://desarrollosdiamante.com/Alexa_.jpeg" />
         <meta property="og:url" content="https://desarrollosdiamante.com/" />
@@ -72,7 +70,7 @@ function App() {
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Isla Diamante | Alexa Delgado" />
+        <meta name="twitter:title" content="Isla Diamante" />
         <meta name="twitter:description" content="Un proyecto único, planeado de manera integral, cuidando siempre el entorno ecológico de la zona. Ofrecemos una gran variedad de servicios y amenidades que te ofrecen la mejor calidad de vida y seguridad que mereces." />
         <meta name="twitter:image" content="https://desarrollosdiamante.com/Alexa_.jpeg" />
  
@@ -87,9 +85,6 @@ function App() {
             <Route path="/es" element={<HomeEs />} />
             <Route path="/en" element={<HomeEn />} />
                       
-            <Route path = '/bio'            element ={<Bio/> } /> 
-            <Route path = '/en-bio'         element ={<BioEn/> } /> 
-             
             <Route path = '/privacidad'     element ={ <PrivacidadEs/> } /> 
             <Route path = '/en-privacy'     element ={ <PrivacidadEn/> } /> 
             

@@ -28,5 +28,3 @@ Antes de firmar cualquier contrato, revisa esta lista legal básica:
 
 Seguir esta lista te ayudará a evitar problemas legales y asegurar una inversión exitosa.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

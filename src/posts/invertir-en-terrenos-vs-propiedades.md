@@ -30,5 +30,3 @@ Muchos desarrollos ofrecen financiamiento directo sin revisión de buró de cré
 
 Invertir en terreno es ideal si buscas seguridad, crecimiento de valor y control total sobre tu inversión.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

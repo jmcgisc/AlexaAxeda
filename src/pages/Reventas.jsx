@@ -208,9 +208,7 @@ export default function Reventas() {
 
               <div className="bg-white/10 rounded-2xl p-6 backdrop-blur-md border border-white/20">
                 <a
-                  href="https://wa.me/525570137764"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/formulario"
                   className="inline-flex w-full items-center justify-center gap-2 bg-white py-4 px-8 rounded-xl font-bold hover:-translate-y-1 transition-all duration-300 shadow-lg"
                   style={{ color: axedaColor }}
                 >

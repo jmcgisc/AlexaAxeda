@@ -20,5 +20,3 @@ Diseña tu vivienda en función del tamaño, forma y ubicación del terreno.
 
 Elige un diseño arquitectónico armónico con el entorno y que eleve la estética del desarrollo.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

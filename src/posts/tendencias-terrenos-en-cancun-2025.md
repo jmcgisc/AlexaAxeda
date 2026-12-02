@@ -26,5 +26,3 @@ Proyectos como el Tren Maya, el Aeropuerto de Tulum y el nuevo puente de la Zona
 
 Invertir hoy en Cancún no es una apuesta, es una estrategia ganadora.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

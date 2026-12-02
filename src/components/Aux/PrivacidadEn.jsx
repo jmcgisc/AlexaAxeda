@@ -10,7 +10,7 @@ const PrivacyEn = () => {
         <p><strong>Last update:</strong> June 2025</p>
 
         <p>
-          At <strong>Isla Diamante</strong>, operated by <strong>Alexa Delgado</strong>, we value your privacy and are committed to protecting the information you share with us when visiting our website:{" "}
+          At <strong>Isla Diamante</strong>, we value your privacy and are committed to protecting the information you share with us when visiting our website:{" "}
           <a href="https://desarrollosdiamante.com" className="text-primary_isla underline" target="_blank" rel="noopener noreferrer">
             https://desarrollosdiamante.com/
           </a>.
@@ -47,9 +47,7 @@ const PrivacyEn = () => {
 
         <h2 className="text-xl font-semibold mt-6 text-primary_isla">6. Your Rights</h2>
         <p>
-          You may request access to, modification, or deletion of your data at any time by writing to:
-          <br />
-          <a href="mailto:realtor.alexadelgado@gmail.com" className="text-primary_isla underline">realtor.alexadelgado@gmail.com</a>
+          You may request access to, modification, or deletion of your data at any time through our contact form.
         </p>
 
         <h2 className="text-xl font-semibold mt-6 text-primary_isla">7. Changes to This Policy</h2>
@@ -59,9 +57,7 @@ const PrivacyEn = () => {
 
         <h2 className="text-xl font-semibold text-primary_isla">8. Contact</h2>
         <p>
-          <strong>Alexa Delgado</strong><br />
-          Commercial Manager – Isla Diamante<br />
-          📧 <a href="mailto:realtor.alexadelgado@gmail.com" className="underline text-primary_isla">realtor.alexadelgado@gmail.com</a><br />
+          <strong>Isla Diamante</strong><br />
           📍 Cancún, Mexico City
         </p>
       </div>

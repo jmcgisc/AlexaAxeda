@@ -130,8 +130,7 @@ Si estás buscando:
 
 ## 📲 Contáctanos y recibe tu guía de inversión
 
-💬 Escríbenos por WhatsApp para recibir el catálogo completo, precios de preventa, ubicaciones y renders:  
-👉 [https://wa.me/5219981234567](https://wa.me/5219981234567)
+💬 Escríbenos a través de nuestro formulario de contacto para recibir el catálogo completo, precios de preventa, ubicaciones y renders.
 
 🌐 O visita nuestro sitio:  
 [https://desarrollosdiamante.com](https://desarrollosdiamante.com)

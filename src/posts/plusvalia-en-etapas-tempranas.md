@@ -25,6 +25,3 @@ Al comprar a bajo precio, el incremento de valor a lo largo del tiempo es mayor 
 ---
 
 Invertir en la etapa inicial de proyectos como Isla Diamante es una de las decisiones más inteligentes en bienes raíces.
-
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

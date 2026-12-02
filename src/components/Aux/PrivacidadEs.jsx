@@ -11,7 +11,7 @@ const PrivacidadES = () => {
         <p><strong>Última actualización:</strong> Junio 2025</p>
 
         <p>
-          En <strong>Isla Diamante</strong>, operado por <strong>Alexa Delgado</strong>, valoramos tu privacidad y nos comprometemos a proteger la información que compartes con nosotros al visitar nuestro sitio web:{" "}
+          En <strong>Isla Diamante</strong>, valoramos tu privacidad y nos comprometemos a proteger la información que compartes con nosotros al visitar nuestro sitio web:{" "}
           <a href="https://desarrollosdiamante.com" className="text-primary_isla underline" target="_blank" rel="noopener noreferrer">
             https://desarrollosdiamante.com/
           </a>.
@@ -48,9 +48,7 @@ const PrivacidadES = () => {
 
         <h2 className="text-xl font-semibold mt-6 text-primary_isla">6. Tus derechos</h2>
         <p>
-          Puedes solicitar el acceso, modificación o eliminación de tus datos en cualquier momento escribiendo a:
-          <br />
-          <a href="mailto:realtor.alexadelgado@gmail.com" className="text-primary_isla underline">realtor.alexadelgado@gmail.com</a>
+          Puedes solicitar el acceso, modificación o eliminación de tus datos en cualquier momento a través de nuestro formulario de contacto.
         </p>
 
         <h2 className="text-xl font-semibold mt-6 text-primary_isla">7. Cambios a esta política</h2>
@@ -60,9 +58,7 @@ const PrivacidadES = () => {
 
         <h2 className="text-xl font-semibold text-primary_isla">8. Contacto</h2>
         <p>
-          <strong>Alexa Delgado</strong><br />
-          Gerente Comercial – Isla Diamante<br />
-          📧 <a href="mailto:realtor.alexadelgado@gmail.com" className="underline text-primary_isla">realtor.alexadelgado@gmail.com</a><br />
+          <strong>Isla Diamante</strong><br />
           📍 Cancún, Ciudad de México
         </p>
       </div>

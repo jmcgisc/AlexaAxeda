@@ -30,5 +30,3 @@ Terrenos en Cancún o Mérida se revenden fácilmente por su alta demanda.
 
 Invertir en tierra es una jugada estratégica para proteger tu capital y hacerlo crecer.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

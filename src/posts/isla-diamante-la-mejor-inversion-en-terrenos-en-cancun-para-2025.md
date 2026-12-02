@@ -103,7 +103,7 @@ Cancún es una de las ciudades con mayor crecimiento poblacional y económico de
 
 Invertir en **Isla Diamante** no es solo comprar un terreno, es **adquirir un pedazo del futuro**. Un lugar con visión, valor y seguridad jurídica.
 
-👉 Visítanos hoy en [https://desarrollosdiamante.com](https://desarrollosdiamante.com) y agenda con tu asesor estrella Alexa Delgado para que te informe todo acerca de esta increíble inversión
+👉 Visítanos hoy en [https://desarrollosdiamante.com](https://desarrollosdiamante.com) y agenda con nuestro equipo de asesores para que te informe todo acerca de esta increíble inversión
 
 No dejes pasar esta oportunidad única de **invertir seguro y con alto rendimiento** en uno de los destinos más prometedores del país.
 

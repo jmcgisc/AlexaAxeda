@@ -25,6 +25,3 @@ Tener escritura, régimen de condominio y fideicomiso brinda seguridad para el c
 ---
 
 Analizar estos factores es fundamental para tomar decisiones inteligentes al invertir en tierra.
-
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

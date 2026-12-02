@@ -18,16 +18,6 @@ const FormularioContacto = () => {
                             </div>
 
                             <div className="inline-flex space-x-2 items-center">
-                                <RiPhoneFill className="text-teal-300 text-xl"/>
-                                <span> +(52) 55 7013 7764 </span>  
-                            </div> 
-
-                            <div className="inline-flex space-x-2 items-center">
-                                <RiMailFill className="text-teal-300 text-xl"/>
-                                <span> realtor.alexadelgado@gmail.com  </span>  
-                            </div>
-                            
-                            <div className="inline-flex space-x-2 items-center">
                                 <ImLocation className="text-teal-300 text-xl"/>
                                 <span> Cd. México, Merida, Cancún </span>  
                             </div>  

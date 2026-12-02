@@ -22,6 +22,4 @@ Una ciudad costera con servicios, conectividad aérea y clima cálido todo el a�
 
 Desarrollos en etapa temprana ofrecen precios atractivos, permitiendo ganar más a medida que el proyecto madura.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764
 

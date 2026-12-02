@@ -28,6 +28,4 @@ El fideicomiso puede devolver el dinero o tomar acciones legales si el desarroll
 
 En Isla Diamante, el uso de fideicomiso garantiza tu inversión desde el primer pago hasta la escrituración.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764
 

@@ -30,5 +30,3 @@ Asegúrate de que el proyecto tiene historial, respaldo legal y experiencia.
 
 Con asesoría adecuada, evitarás estos errores y protegerás tu inversión.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

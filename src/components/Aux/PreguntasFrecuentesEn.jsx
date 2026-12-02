@@ -136,7 +136,7 @@ const faqData = [
     items: [
       {
         q: "How to get more information?",
-        to: "Consult with your advisor Alexa Delgado +(52) 55 7013 7764"
+        to: "Consult with your advisor through the contact form."
       }
     ]
   }

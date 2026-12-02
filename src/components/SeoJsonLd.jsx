@@ -11,13 +11,7 @@ const SeoJsonLd = () => (
         "sameAs": [
           "https://www.facebook.com/isladiamantecancun",
           "https://www.instagram.com/isladiamantecancun"
-        ],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+52-5570137764",
-          "contactType": "Sales",
-          "areaServed": "MX"
-        }
+        ]
       })
     }}
   />

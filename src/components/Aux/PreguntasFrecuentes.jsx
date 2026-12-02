@@ -136,7 +136,7 @@ const faqData = [
     items: [
       {
         q: "¿Cómo obtener más información?",
-        a: "Consulta con tu asesor Alexa Delgado +(52) 55 7013 7764"
+        a: "Consulta con tu asesor a través del formulario de contacto."
       }
     ]
   }

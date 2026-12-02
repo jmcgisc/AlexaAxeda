@@ -28,20 +28,20 @@ const FooterEs = () => {
           <a  href="https://www.instagram.com/altan.are?igsh=MWU2NTZsZ2FjeXRjZQ=="          
               target= "_blank" 
               className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="Instagram Alexa Delgado" > 
+              aria-label="Instagram Isla Diamante" > 
             <FaInstagramSquare />
           </a>
 
           <a  href="https://www.facebook.com/share/r/19ERrYf2a4/" 
               target= "_blank" 
               className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="Facebook Alexa Delgado" > 
+              aria-label="Facebook Isla Diamante" > 
             <FaFacebook />
           </a>
           
           <a  href="https://x.com/AlexaDelga38913?s=09" 
               className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="X Alexa Delgado" 
+              aria-label="X Isla Diamante" 
           >
             <FaXTwitter />
           </a> 
@@ -49,14 +49,14 @@ const FooterEs = () => {
           <a href="https://www.linkedin.com/in/alexa-delgado-65028a351?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"       
               target= "_blank"
               className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="Linkedin Alexa Delgado" 
+              aria-label="Linkedin Isla Diamante" 
               >
             <FaLinkedin />
           </a> 
 
           <a href="" 
               className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="Tik Tok Alexa Delgado" 
+              aria-label="Tik Tok Isla Diamante" 
               >
             <FaTiktok />
           </a> 
@@ -71,13 +71,6 @@ const FooterEs = () => {
         </h3>
 
         <nav className="mt-4 flex flex-col md:flex-row items-center justify-between gap-4">
-  
-          <p  className="text-primary_isla lg:text-xl lg:mt-4"> 
-            <NavLink  to = "/bio" 
-                      target="_blank"
-            > Alexa Delgado 
-            </NavLink>
-          </p>
   
           <p  className="text-primary_isla lg:text-xl lg:mt-4">
             <NavLink  to = "/preguntas" 
@@ -127,16 +120,8 @@ const FooterEs = () => {
         
       </div>
 
-      {/* CopyRight */}
-      <div className="mt-20">
-        <p className="text-gray-300 text-center">
-          © Alexa Delgado Isla Diamante 2025 - All Rights Reserved
-        </p>
-      </div>
-
-      {/* Derechos reservados y Powered by */}
-      <div className="mt-6 text-center text-xs text-gray-400 dark:text-gray-600">
-        <p>© {new Date().getFullYear()} Isla Diamante. Todos los derechos reservados.</p>
+      {/* Powered by */}
+      <div className="mt-12 text-center text-xs text-gray-400 dark:text-gray-600">
          <div className="flex items-center gap-2 text-sm text-neutral-500 dark:text-neutral-500">
             <span>Desarrollado con</span>
             <span className="text-red-500">❤️</span>

@@ -31,5 +31,3 @@ Compra **propiedad privada** o desarrollos con régimen de condominio y fideicom
 
 Invertir en tierra es seguro siempre que tengas claridad sobre su régimen de propiedad.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

@@ -34,5 +34,3 @@ Fechas estimadas de entrega física del terreno y firma de escritura.
 
 Leer y comprender el contrato es fundamental. Si puedes, consulta con un abogado especializado antes de firmar.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

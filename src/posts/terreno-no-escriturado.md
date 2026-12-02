@@ -31,5 +31,3 @@ Solo si hay confianza total en el vendedor y existe un plan legal claro para esc
 
 Si un terreno no está escriturado, asesórate antes de firmar o pagar. Es tu patrimonio el que está en juego.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

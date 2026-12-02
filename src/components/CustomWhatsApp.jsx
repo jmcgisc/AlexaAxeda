@@ -43,12 +43,10 @@ export default function CustomWhatsApp() {
           </div>
           <div className="p-3 bg-white">
             <a
-              href="https://wa.me/525570137764"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/formulario"
               className="block text-center bg-green-500 text-white py-2 rounded-lg hover:bg-green-600 transition-colors"
             >
-              Abrir conversación en WhatsApp
+              Ir al formulario de contacto
             </a>
           </div>
         </div>

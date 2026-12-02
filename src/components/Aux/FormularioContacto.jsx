@@ -88,14 +88,6 @@ const FormularioContacto = () => {
                                 <h1 className="font-title text-5xl xl:text-7xl tracking-wide py-10 xl:py-20"> Contáctame </h1>
                                 <p  className ="p-2 text-cyan-100 text-sm">Te asesoramos desde el primer momento y te acompañamos en todo el proceso de compra, estás a un paso de comenzar con la mejor inversión</p>
                             </div> 
-                            <div className="inline-flex space-x-2 items-center">
-                                <RiPhoneFill className="text-teal-300 text-xl"/>
-                                <span> +(52) 55 7013 7764 </span>  
-                            </div>  
-                            <div className="inline-flex space-x-2 items-center">
-                                <RiMailFill className="text-teal-300 text-xl"/>
-                                <span> realtor.alexadelgado@gmail.com  </span>  
-                            </div> 
                             <div className="inline-flex space-x-2 items-center"> 
                                 <ImLocation className="text-teal-300 text-xl"/>
                                 <span> Cd. México, Cancún </span>  
@@ -112,7 +104,7 @@ const FormularioContacto = () => {
                             <form onSubmit={handleSubmit} id="form" action ="" className="flex flex-col space-y-4 " >
                                 <InputField value={values.nombreCompleto}   handleChange={handleChange} label ="Nombre Completo"        aria-labelledby="Nombre Completo" name="nombreCompleto"   type="text"     placeholder="Juan Perez" />
                                 <InputField value={values.telefonoMovil}    handleChange={handleChange} label ="Telefono Móvil"         aria-labelledby="Teléfono Móvil"  name="telefonoMovil"    type="text"     placeholder="+52 55 55 55 55 55" />
-                                <InputEmail value={values.email}            handleChange={handleChange} label ="E-mail"                 aria-labelledby="E-Mail"          name="email"            type="email"    placeholder="realtor.alexadelgado@gmail.com " />
+                                <InputEmail value={values.email}            handleChange={handleChange} label ="E-mail"                 aria-labelledby="E-Mail"          name="email"            type="email"    placeholder="correo@ejemplo.com" />
                                 <SelectFieldsBudget                         handleChange={handleChange} label ="Inversión"              aria-labelledby="Inversión estimada para el enganche" name="presupuesto"  />
                                 <SelectFieldsInvestment                     handleChange={handleChange} label ="Destino de la compra"   aria-labelledby="Destino de la compra"                name="interesadoEn" />
                                 <TextAreaField value={values.mensaje}       handleChange={handleChange} label ="Mensaje"                aria-labelledby="Mensaje "                            name="mensaje" />

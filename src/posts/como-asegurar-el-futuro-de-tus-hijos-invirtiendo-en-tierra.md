@@ -16,5 +16,3 @@ Puedes adquirirlo sin buró ni hipoteca. Heredarlo es más simple que una casa a
 
 Invertir en tierra es un respaldo financiero y activo que puede usarse o venderse en el futuro.
 
-Alexa Delgado - Asesor inmobiliaria 
-+(52) 55 7013 7764

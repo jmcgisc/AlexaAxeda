@@ -1,5 +1,5 @@
 import { Fragment, useState, useEffect } from "react";
-import { RiMenuLine, RiCloseLine, RiPhoneFill } from "react-icons/ri";
+import { RiMenuLine, RiCloseLine } from "react-icons/ri";
 import { BiChevronDown } from "react-icons/bi";
 import { NavLink, Link } from "react-router-dom";
 import { Menu, Transition } from "@headlessui/react";
@@ -26,17 +26,8 @@ const Headers = () => {
 
   return (
     <div>
-      {/* Línea asesor fija en la parte superior */}
-      <div className="fixed top-0 left-0 w-full text-sm py-1 px-4 flex justify-end items-center gap-2 z-50 bg-gray-800 text-white transition-colors duration-300">
-        <span>Línea Asesor:</span>
-        <a href="tel:+525570137764" className="underline">
-          +(52) 55 7013 7764
-        </a>
-        <RiPhoneFill />
-      </div>
-
       <header
-        className="flex  top-0  items-center  justify-between w-full px-6 py-2 sticky z-40 mt-[2rem] text-black dark:bg-gray-800 dark:text-white transition-colors duration-300 shadow-md"
+        className="flex  top-0  items-center  justify-between w-full px-6 py-2 sticky z-40 text-black dark:bg-gray-800 dark:text-white transition-colors duration-300 shadow-md"
       >
         {/* Navegación */}
         <nav
@@ -133,12 +124,6 @@ const Headers = () => {
               </Menu.Items>
             </Transition>
           </Menu>
-
-          <div className="px-10 py-2 rounded-md border border-gray-300 dark:bg-gray-800 text-sm text-center font-mono font-medium text-gray-700 dark:text-gray-200 shadow-sm hover:bg-gray-50 dark:hover:bg-gray-700 focus:outline-none focus:border-orange-600 focus:ring-orange-600 focus:ring-1">
-            <NavLink onClick={() => setShowMenu(!showMenu)} to="/bio">
-              Alexa Delgado
-            </NavLink>
-          </div>
         </nav>
 
         {/* Toggle para modo oscuro */}
