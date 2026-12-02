@@ -33925,7 +33925,7 @@ export default [
   },
   {
     "question": "¿Cómo obtener más información?",
-    "answer": "Consulta con tu asesor Alexa Delgado +(52) 55 7013 7764",
+    "answer": "Consulta con tu asesor a través del formulario de contacto.",
     "embedding": [
       -0.017793478444218636,
       0.012800544500350952,

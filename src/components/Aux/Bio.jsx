@@ -1,3 +1,4 @@
+/*
 import React from 'react';
 import FormularioContacto from "../Aux/FormularioContacto";
 // Icons 
@@ -57,7 +58,7 @@ const Bio = () => {
                 <h3 className="text-2xl font-semibold text-gray-800 dark:text-white mb-6">Conecta conmigo</h3>
                 <div className="flex justify-center space-x-6">
 
-                    {/* Social media */}
+                    {/* Social media * /}
                     <nav className="flex items-center gap-4">
                         <a href="https://www.instagram.com/asesor.alexadelgado/" target="_blank" className="block text-primary_isla p-4 bg-diamante rounded-full">
                             <FaInstagramSquare />
@@ -91,3 +92,5 @@ const Bio = () => {
 };
 
 export default Bio;
+
+*/
