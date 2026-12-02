@@ -1,7 +1,7 @@
 {
-  "name": "Isla Diamante | Alexa Delgado",
+  "name": "Isla Diamante",
   "short_name": "IslaDiamante",
-  "description": "Terrenos residenciales en Mérida y Cancún. Invierte sin comprobar buró de crédito. Asesoría profesional por Alexa Delgado.",
+  "description": "Terrenos residenciales en Mérida y Cancún. Invierte sin comprobar buró de crédito.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

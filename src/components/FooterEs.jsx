@@ -25,42 +25,6 @@ const FooterEs = () => {
 
         {/* Social media */}
         <nav className="flex items-center gap-4">
-          <a  href="https://www.instagram.com/altan.are?igsh=MWU2NTZsZ2FjeXRjZQ=="          
-              target= "_blank" 
-              className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="Instagram Isla Diamante" > 
-            <FaInstagramSquare />
-          </a>
-
-          <a  href="https://www.facebook.com/share/r/19ERrYf2a4/" 
-              target= "_blank" 
-              className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="Facebook Isla Diamante" > 
-            <FaFacebook />
-          </a>
-          
-          <a  href="https://x.com/AlexaDelga38913?s=09" 
-              className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="X Isla Diamante" 
-          >
-            <FaXTwitter />
-          </a> 
-
-          <a href="https://www.linkedin.com/in/alexa-delgado-65028a351?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"       
-              target= "_blank"
-              className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="Linkedin Isla Diamante" 
-              >
-            <FaLinkedin />
-          </a> 
-
-          <a href="" 
-              className="block text-white p-4 bg-primary_isla rounded-full"
-              aria-label="Tik Tok Isla Diamante" 
-              >
-            <FaTiktok />
-          </a> 
-
         </nav>
       </div> 
 
@@ -118,18 +82,6 @@ const FooterEs = () => {
 
         </nav>
         
-      </div>
-
-      {/* Powered by */}
-      <div className="mt-12 text-center text-xs text-gray-400 dark:text-gray-600">
-         <div className="flex items-center gap-2 text-sm text-neutral-500 dark:text-neutral-500">
-            <span>Desarrollado con</span>
-            <span className="text-red-500">❤️</span>
-            <span>por</span>
-            <a href="https://stratik.com.mx" className="font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-              Stratik
-            </a>
-          </div>
       </div>
 
     </footer>

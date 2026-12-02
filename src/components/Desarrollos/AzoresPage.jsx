@@ -518,7 +518,7 @@ const AzoresPage = () => {
         title="Isla Diamante - Invierte con confianza"
         description="Terrenos residenciales en Cancún con plusvalía garantizada."
         url="https://desarrollosdiamante.com/"
-        image="https://desarrollosdiamante.com/Alexa_.jpeg"
+        image="https://desarrollosdiamante.com/Diamante-icono.png"
       />
     </>
   );

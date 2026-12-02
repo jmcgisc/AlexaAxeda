@@ -29,7 +29,7 @@ export const HomeEn = () => {
         <meta name="keywords" content="Isla Diamante Cancún, Terrenos en Cancún, Inversiones" />
         <meta property="og:title" content="Isla Diamante - Invest in Cancun" />
         <meta property="og:description" content="Invest in paradise. Buy your land in Cancun with security, capital gains and without interests." />
-        <meta property="og:image" content="https://desarrollosdiamante.com/Alexa_.jpeg" />
+        <meta property="og:image" content="https://desarrollosdiamante.com/Diamante-icono.png" />
         <meta property="og:url" content="https://desarrollosdiamante.com/" />
         <link rel="canonical" href="https://desarrollosdiamante.com/" />
       </Helmet>

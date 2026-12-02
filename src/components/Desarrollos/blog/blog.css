@@ -1,4 +1,4 @@
-/* Coherencia Desarrollos Diamante (gold/black/white) + grid y microinteracciones del blog Stratik */
+/* Coherencia Desarrollos Diamante (gold/black/white) + grid y microinteracciones del blog */
 :root{ --dd-bg:#0b0b0b; --dd-text:#f4f4f4; --dd-muted:#b9c0cc; --dd-card:#121212; --dd-border:#232323; --dd-gold:#d4af37; }
 .dd-container{ width:min(1100px,92%); margin-inline:auto; padding:18px 0 80px; color:var(--dd-text) }
 .dd-hero{ padding:40px 0 10px; border-bottom:1px solid var(--dd-border); margin-bottom:16px }

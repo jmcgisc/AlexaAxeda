@@ -1,4 +1,4 @@
-﻿1. Sobre el Proyecto
+1. Sobre el Proyecto
 * 1.1. ¿Qué es Isla Diamante Cancún?
 Es un desarrollo residencial en condominio con 3,284 terrenos distribuidos en 19 privadas exclusivas y una zona comercial.
 * 1.2. ¿Dónde está ubicado el desarrollo?
@@ -52,4 +52,4 @@ En 2029 para Azores, 2033 para los demás.
 $20/m² mensual aprox., ajustable.
 9. Contacto
                         * ¿Cómo obtener más información?
-Consulta con tu asesor Alexa Delgado +(52) 55 7013 7764
+Consulta con tu asesor a través del formulario de contacto.

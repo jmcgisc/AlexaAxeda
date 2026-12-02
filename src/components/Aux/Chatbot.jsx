@@ -28,7 +28,7 @@ const Chatbot = () => {
 
   return (
     <div className="fixed bottom-4 right-4 w-72 bg-white dark:bg-gray-800 border border-gray-300 rounded-lg shadow-lg z-50 flex flex-col">
-      <div className="bg-diamante text-black p-3 rounded-t-lg font-bold">Alexa Virtual</div>
+      <div className="bg-diamante text-black p-3 rounded-t-lg font-bold">Asistente Virtual</div>
       <div className="flex-1 p-3 space-y-2 overflow-y-auto max-h-64 text-sm">
         {messages.map((msg, i) => (
           <div key={i} className={`text-${msg.sender === "bot" ? "left" : "right"} text-black dark:text-white`}>

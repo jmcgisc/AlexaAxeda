@@ -479,7 +479,7 @@ const MadeiraPageEn = () => {
         title="Isla Diamante - Invest with confidence"
         description="Residential lots in Cancún with guaranteed appreciation."
         url="https://desarrollosdiamante.com/en/"
-        image="https://desarrollosdiamante.com/Alexa_.jpeg"
+        image="https://desarrollosdiamante.com/Diamante-icono.png"
       />
     </>
   );

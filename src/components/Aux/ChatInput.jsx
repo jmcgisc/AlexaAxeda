@@ -21,7 +21,7 @@ const ChatInput = ({ onSend }) => {
 
   return (
     <div className="w-full">
-      <div className="text-sm text-gray-500 mb-2">🤖💬 Estás chateando con <strong>Alexa Virtual  </strong> el asistente de<strong> Isla Diamante</strong></div>
+      <div className="text-sm text-gray-500 mb-2">🤖💬 Estás chateando con el <strong>Asistente Virtual</strong> de <strong>Isla Diamante</strong></div>
 
       <form onSubmit={handleSubmit} className="flex items-center gap-2 border-t pt-4">
         <input

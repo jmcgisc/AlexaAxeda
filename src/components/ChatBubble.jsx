@@ -6,7 +6,7 @@ export default function ChatBubble() {
   const [messages, setMessages] = useState([
     {
       sender: "bot",
-      text: "👋 ¡Hola! Soy Alexa, coordinadora de Desarrollos Diamante. ¿En qué puedo ayudarte hoy?",
+      text: "👋 ¡Hola! Soy el asistente virtual de Desarrollos Diamante. ¿En qué puedo ayudarte hoy?",
       timestamp: new Date()
     },
   ]);

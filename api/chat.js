@@ -156,7 +156,7 @@ export default async function handler(req, res) {
     const contextText =
       matches && matches.length > 0
         ? buildContext(matches)
-        : "No encontré información en los documentos sobre eso. Para conocer precios y planes actualizados de Isla Diamante, contacta con nuestra asesora Alexa Delgado 📲 +52 55 7013 7764.";
+        : "No encontré información en los documentos sobre eso. Para conocer precios y planes actualizados de Isla Diamante, contáctanos a través de nuestro formulario de contacto.";
 
     console.log("📌 Contexto (primeros 400 chars):", contextText.slice(0, 400));
 

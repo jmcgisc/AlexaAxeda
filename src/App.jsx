@@ -19,7 +19,6 @@ import PalauPage            from "../src/components/Desarrollos/PalauPage";
 import PalauPageEn          from "../src/components/Desarrollos/PalauPageEn";
 import CookieDashboard      from "../src/components/Aux/CookieDashboard";
 import ChatLogsDashboard    from "../src/components/Aux/ChatLogsDashboard";
-import CookieConsent        from "./components/Aux/CookieConsent";
 import LanguageDetector     from "./components/Aux/LanguageDetector";
 import ChatbotGPT           from "./components/Aux/ChatbotGPT";
 import { HomeEs }           from "./components/Home/HomeEs";
@@ -52,7 +51,6 @@ function App() {
       <>
       <HelmetProvider>
       <SeoJsonLd />
-      <CookieConsent />
         <div className="min-h-screen text-black dark:bg-black dark:text-white transition-colors duration-300"> 
 
         <Helmet>
@@ -64,7 +62,7 @@ function App() {
         {/* Open Graph / Facebook */}
         <meta property="og:title" content="Isla Diamante" />
         <meta property="og:description" content="Un proyecto único, planeado de manera integral, cuidando siempre el entorno ecológico de la zona. Ofrecemos una gran variedad de servicios y amenidades que te ofrecen la mejor calidad de vida y seguridad que mereces" />
-        <meta property="og:image" content="https://desarrollosdiamante.com/Alexa_.jpeg" />
+        <meta property="og:image" content="https://desarrollosdiamante.com/Diamante-icono.png" />
         <meta property="og:url" content="https://desarrollosdiamante.com/" />
         <meta property="og:type" content="website" />
 
@@ -72,7 +70,7 @@ function App() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Isla Diamante" />
         <meta name="twitter:description" content="Un proyecto único, planeado de manera integral, cuidando siempre el entorno ecológico de la zona. Ofrecemos una gran variedad de servicios y amenidades que te ofrecen la mejor calidad de vida y seguridad que mereces." />
-        <meta name="twitter:image" content="https://desarrollosdiamante.com/Alexa_.jpeg" />
+        <meta name="twitter:image" content="https://desarrollosdiamante.com/Diamante-icono.png" />
  
       </Helmet>
       

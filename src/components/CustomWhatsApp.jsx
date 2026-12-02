@@ -19,18 +19,18 @@ export default function CustomWhatsApp() {
         <div className="absolute bottom-16 left-0 w-80 bg-white rounded-lg shadow-xl overflow-hidden border border-gray-200">
           <div className="bg-green-500 p-3 text-white flex justify-between items-center">
             <div className="flex items-center">
-              <img 
-                src="Alexa_.jpeg" 
-                alt="Asesor Alexa" 
+              <img
+                src="Diamante-icono.png"
+                alt="Asesor Isla Diamante"
                 className="w-10 h-10 rounded-full mr-3"
               />
               <div>
-                <p className="font-semibold">Asesor Alexa</p>
+                <p className="font-semibold">Asesor Virtual</p>
                 <p className="text-xs">Desarrollos Isla Diamante</p>
               </div>
             </div>
-            <button 
-              onClick={() => setIsOpen(false)} 
+            <button
+              onClick={() => setIsOpen(false)}
               className="text-white hover:text-gray-200"
             >
               ✕

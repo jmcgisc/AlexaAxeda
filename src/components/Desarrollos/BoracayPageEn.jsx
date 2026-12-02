@@ -142,7 +142,7 @@ const BoracayPageEn = () => {
         title="Isla Diamante - Invest with confidence"
         description="Residential lots in Cancún with guaranteed appreciation."
         url="https://desarrollosdiamante.com/en/"
-        image="https://desarrollosdiamante.com/Alexa_.jpeg"
+        image="https://desarrollosdiamante.com/Diamante-icono.png"
       />
 
       <section className="min-h-screen bg-gradient-to-b from-white to-blue-50 dark:from-gray-900 dark:to-diamonBlack py-20 px-4 md:px-8 text-gray-800 ">
